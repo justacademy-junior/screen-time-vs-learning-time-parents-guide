@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Screen Time vs Learning Time: How Parents Can Make Technology More Productive</title>
+<meta name="description" content="Three quick questions that tell you if your child is learning or just scrolling, plus simple habits that turn everyday technology into learning time.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#17194a;--screen:#35c7f0;--lime:#c6f432;--sun:#ffc93c;--coral:#ff6f61;--paper:#f5f6ff;--white:#fff}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Figtree,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Bricolage Grotesque',Georgia,sans-serif;line-height:1.1}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{background:var(--ink);color:var(--white)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:16px;padding-bottom:16px;gap:12px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:19px}
+nav{display:flex;gap:8px;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:600;font-size:15px;padding:8px 14px;border-radius:99px;transition:background .2s}
+nav a:hover{background:rgba(255,255,255,.14)}
+nav a.cta{background:var(--lime);color:var(--ink)}
+.hero{background:var(--ink);color:var(--white);padding:36px 0 90px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.hero h1{font-size:clamp(36px,5.6vw,64px);font-weight:800;letter-spacing:-.02em}
+.hero p.lead{margin:20px 0 26px;font-size:19px;max-width:30em;color:#d9dcff}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 24px;border-radius:14px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn.main{background:var(--lime);color:var(--ink);box-shadow:0 6px 0 #8fb81a}
+.btn.alt{background:transparent;color:var(--white);border:2px solid #5b5fa8}
+.tablet{background:#0e1032;border-radius:30px;padding:14px;box-shadow:0 30px 60px rgba(0,0,0,.4);transform:rotate(2deg)}
+.display{border-radius:20px;padding:22px;background:#3a3c66;color:#b9bbe0;transition:background .5s,color .5s}
+.tablet[data-level="1"] .display{background:#2b5f86;color:#e6f6ff}
+.tablet[data-level="2"] .display{background:#1f7d94;color:#f0fdff}
+.tablet[data-level="3"] .display{background:var(--lime);color:var(--ink)}
+.display h2{font-size:24px;margin-bottom:4px}
+.display .sub{font-size:15px;margin-bottom:16px}
+.check{display:flex;gap:12px;align-items:center;width:100%;text-align:left;font:inherit;color:inherit;background:rgba(255,255,255,.16);border:2px solid transparent;border-radius:14px;padding:12px 14px;margin-top:9px;cursor:pointer;transition:background .2s,border-color .2s}
+.check:hover{border-color:currentColor}
+.check .box{flex:none;width:28px;height:28px;border-radius:9px;border:3px solid currentColor;display:grid;place-items:center;font-weight:800}
+.check[aria-pressed="true"] .box{background:var(--ink);color:var(--lime);border-color:var(--ink)}
+.check[aria-pressed="true"] .box::after{content:"\2713"}
+.check b{display:block;font-size:16px}
+.check span.t{font-size:14px;opacity:.9}
+.meter{height:12px;border-radius:9px;background:rgba(0,0,0,.25);margin-top:18px;overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:var(--sun);border-radius:9px;transition:width .5s}
+.verdict{margin-top:12px;font-weight:700;font-size:17px;min-height:52px}
+.sec{padding:76px 0}
+.sec h2{font-size:clamp(28px,4vw,42px);margin-bottom:12px;letter-spacing:-.01em}
+.sec>.wrap>p.intro{max-width:36em;margin-bottom:34px;color:#42457a}
+.plate{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+details{background:var(--white);border-radius:22px;padding:20px;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);transition:transform .2s}
+details:hover{transform:translate(-2px,-2px)}
+details:nth-child(1){background:#e9ffb0}details:nth-child(2){background:#d3f3ff}details:nth-child(3){background:#fff0bd}details:nth-child(4){background:#ffd9d4}
+summary{cursor:pointer;list-style:none;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:21px}
+summary::-webkit-details-marker{display:none}
+summary small{display:block;font-family:Figtree,sans-serif;font-weight:600;font-size:14px;margin-top:4px}
+details p{margin-top:12px;font-size:15px}
+.band{background:var(--sun)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{display:flex;flex-direction:column;background:var(--white);border-radius:24px;padding:24px;text-decoration:none;border:3px solid var(--ink);transition:transform .25s,box-shadow .25s;min-height:210px}
+.card:hover{transform:translateY(-6px) rotate(-1deg);box-shadow:0 14px 0 var(--ink)}
+.card .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:24px;margin-bottom:14px}
+.card h3{font-size:22px;margin-bottom:6px}
+.card p{font-size:15px;flex:1}
+.card .go{font-weight:700;margin-top:14px;text-decoration:underline;text-underline-offset:4px}
+.c1 .ic{background:var(--lime)}.c2 .ic{background:var(--screen)}.c3 .ic{background:var(--coral)}.c4 .ic{background:var(--sun)}.c5 .ic{background:#cdb8ff}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.tip{background:var(--ink);color:var(--white);border-radius:22px;padding:24px}
+.tip h3{font-size:20px;margin-bottom:8px;color:var(--lime)}
+.tip p{font-size:15px;color:#d9dcff}
+footer{background:var(--ink);color:#d9dcff;padding:44px 0 30px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:26px;justify-content:space-between}
+footer a{display:block;text-decoration:none;padding:3px 0}
+footer a:hover{color:var(--lime)}
+footer .fine{width:100%;font-size:14px;border-top:1px solid #34377a;padding-top:18px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.plate{grid-template-columns:1fr 1fr}.tablet{transform:none}}
+@media(max-width:520px){.plate{grid-template-columns:1fr}.sec{padding:56px 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<a class="logo" href="#top" aria-label="Screen Time vs Learning Time home">
+<svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rect x="3" y="5" width="32" height="24" rx="7" fill="#35c7f0"/><path d="M12 19l5 5 10-11" fill="none" stroke="#17194a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="13" y="31" width="12" height="4" rx="2" fill="#c6f432"/></svg>
+Screen to Skill
+</a>
+<nav aria-label="Main">
+<a href="#check">Quick check</a>
+<a href="#plate">The plate</a>
+<a href="#links">Resources</a>
+<a class="cta" href="https://justacademyjunior.com/free-demo" target="_blank" rel="noopener">Free demo</a>
+</nav>
+</div>
+</header>
+
+<main id="top">
+<section class="hero" id="check">
+<div class="wrap">
+<div>
+<h1>Is your child learning, or just scrolling?</h1>
+<p class="lead">The clock cannot tell you. Three quick questions can. Tap the ones that are true for your child's last screen session and watch the screen change.</p>
+<div class="btns">
+<a class="btn main" href="https://justacademyjunior.com/free-demo" target="_blank" rel="noopener">Book a free demo</a>
+<a class="btn alt" href="https://justacademyjunior.com/blog/screen-time-vs-learning-time-how-parents-can-make-technology-more-productive" target="_blank" rel="noopener">Read the full guide</a>
+</div>
+</div>
+<div class="tablet" id="tablet" data-level="0">
+<div class="display">
+<h2>Last session check</h2>
+<p class="sub">Tap everything that was true.</p>
+<button class="check" aria-pressed="false"><span class="box"></span><span><b>Purpose</b><span class="t">They knew why they were using it.</span></span></button>
+<button class="check" aria-pressed="false"><span class="box"></span><span><b>Participation</b><span class="t">They were thinking, not just watching.</span></span></button>
+<button class="check" aria-pressed="false"><span class="box"></span><span><b>Product</b><span class="t">They have something to show for it.</span></span></button>
+<div class="meter" aria-hidden="true"><i id="bar"></i></div>
+<p class="verdict" id="verdict" aria-live="polite">Pure screen time so far. Tap what applies.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec" id="plate">
+<div class="wrap">
+<h2>Build a balanced plate of screens</h2>
+<p class="intro">Nobody needs a ban. A healthy week has a bit of everything, in the right amounts. Tap a card to see what goes on each part of the plate.</p>
+<div class="plate">
+<details><summary>Vegetables<small>Create something</small></summary><p>Writing, drawing, coding and making short videos. Effort goes in, a skill comes out. Make these the biggest part of the week.</p></details>
+<details><summary>Protein<small>Practise what school taught</small></summary><p>Maths drills, spelling games and quizzes. Short, regular and focused. Twenty good minutes beat a tired hour.</p></details>
+<details><summary>Snacks<small>Rest and play</small></summary><p>A funny clip or a light game after school. Perfectly healthy in small portions, because brains need breaks too.</p></details>
+<details><summary>Dessert<small>Endless scrolling</small></summary><p>Autoplay and never ending feeds. A little is harmless. A lot crowds out sleep, play and conversation.</p></details>
+</div>
+</div>
+</section>
+
+<section class="sec band">
+<div class="wrap">
+<h2>Small habits that make big differences</h2>
+<p class="intro">None of these need special equipment. Pick one and try it for a week.</p>
+<div class="tips">
+<div class="tip"><h3>Ask the goal question</h3><p>Before the device comes out, ask what your child plans to do with it. A tiny goal turns drifting into learning.</p></div>
+<div class="tip"><h3>Build a focus corner</h3><p>A table, good light, a notebook and a water bottle in a shared room. When they sit there, it is learning mode.</p></div>
+<div class="tip"><h3>Give a five minute warning</h3><p>Let them save their progress and plan something pleasant for afterwards. Calm endings mean fewer tears.</p></div>
+<div class="tip"><h3>Ask them to teach you</h3><p>If your child can explain what they learned in their own words, it has stuck. If not, you know what to revisit.</p></div>
+</div>
+</div>
+</section>
+
+<section class="sec" id="links">
+<div class="wrap">
+<h2>Keep going with these resources</h2>
+<p class="intro">Everything you need to take the next step is one tap away.</p>
+<div class="cards">
+<a class="card c1" href="https://justacademyjunior.com/blog/screen-time-vs-learning-time-how-parents-can-make-technology-more-productive" target="_blank" rel="noopener"><div class="ic">&#128214;</div><h3>Read the full blog</h3><p>The complete guide to making technology more productive at home.</p><span class="go">Open the blog</span></a>
+<a class="card c2" href="https://justacademyjunior.com/free-demo" target="_blank" rel="noopener"><div class="ic">&#127912;</div><h3>Free demo class</h3><p>See how guided learning turns screen hours into real skills.</p><span class="go">Book a demo</span></a>
+<a class="card c3" href="https://justacademyjunior.com/programs" target="_blank" rel="noopener"><div class="ic">&#128640;</div><h3>Explore programs</h3><p>Courses designed for young learners, with friendly mentors.</p><span class="go">See programs</span></a>
+<a class="card c4" href="https://www.justacademy.co/" target="_blank" rel="noopener"><div class="ic">&#127891;</div><h3>JustAcademy courses</h3><p>Browse the wider range of modern skill courses.</p><span class="go">Visit JustAcademy</span></a>
+<a class="card c5" href="https://justacademyjunior.com/contact" target="_blank" rel="noopener"><div class="ic">&#128172;</div><h3>Enroll now</h3><p>Ready to start? Talk to the team and pick the right program.</p><span class="go">Get in touch</span></a>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div><strong style="color:#fff;font-family:'Bricolage Grotesque',sans-serif;font-size:20px">Screen to Skill</strong><p style="max-width:22em;margin-top:6px">Helping parents turn everyday technology into learning time.</p></div>
+<div><a href="https://justacademyjunior.com/blog/screen-time-vs-learning-time-how-parents-can-make-technology-more-productive" target="_blank" rel="noopener">Blog</a><a href="https://justacademyjunior.com/free-demo" target="_blank" rel="noopener">Free demo</a><a href="https://justacademyjunior.com/programs" target="_blank" rel="noopener">Programs</a></div>
+<div><a href="https://www.justacademy.co/" target="_blank" rel="noopener">JustAcademy</a><a href="https://justacademyjunior.com/contact" target="_blank" rel="noopener">Contact and enroll</a></div>
+<p class="fine">Screen Time vs Learning Time: How Parents Can Make Technology More Productive</p>
+</div>
+</footer>
+
+<script>
+(function(){
+var t=document.getElementById('tablet'),b=document.getElementById('bar'),v=document.getElementById('verdict');
+var msgs=['Pure screen time so far. Tap what applies.','A start. One more tap and it gets interesting.','Almost there. Add the last one and this is learning time.','Learning time. That session was worth every minute.'];
+var btns=t.querySelectorAll('.check');
+btns.forEach(function(x){x.addEventListener('click',function(){
+x.setAttribute('aria-pressed',x.getAttribute('aria-pressed')==='true'?'false':'true');
+var n=t.querySelectorAll('.check[aria-pressed="true"]').length;
+t.setAttribute('data-level',n);b.style.width=(n/3*100)+'%';v.textContent=msgs[n];
+});});
+})();
+</script>
+</body>
+</html>
